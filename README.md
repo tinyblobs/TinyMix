@@ -4,11 +4,11 @@ ciao. this little purple blob with the headphones does the volume for every app 
 
 <img src=".github/screens.webp" width="320" alt="the open TinyMix window: a purple blob with headphones, one slider for the whole pc, and one each for brave, discord, steam and the system sounds">
 
-**[download TinyMix](https://github.com/tinyblobs/TinyMix/releases/latest/download/TinyMix.zip)** for windows 10 and 11. (i only tried 11.)
+**[download TinyMix](https://github.com/tinyblobs/TinyMix/releases/latest)** for windows 10 and 11. (i only tried 11.)
 
 ### how it works
 
-1. right-click the zip and pick "extract all". put the folder somewhere like documents.
+1. get TinyMix.zip from there, right-click it and pick "extract all". put the folder somewhere like documents.
 2. open TinyMix.exe. he moves in next to the clock. can't see him? click the little ^ arrow down there. he's shy.
 3. click him to open the mixer.
 4. drag a slider, or just scroll on it. click the speaker to mute.
