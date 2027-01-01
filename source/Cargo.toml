@@ -1,0 +1,26 @@
+cargo-features = ["panic-immediate-abort"]
+
+[package]
+name = "tinymix"
+version = "1.0.1" # also ends up in the exe's Properties
+description = "TinyMix"
+edition = "2021"
+build = "build.rs"
+
+[profile.release]
+panic = "immediate-abort" # leaves out the crash messages, which nobody would see
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev]
+panic = "abort"
+
+# One object per function, so the linker only keeps the few builtins actually used. Rust warns that this
+# matches nothing, but without it the exe is 60 KB bigger.
+[profile.release.package.compiler_builtins]
+codegen-units = 10000
+
+[features]
+demo = []

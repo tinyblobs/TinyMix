@@ -1,0 +1,5 @@
+# Built without the standard library, so `core` is compiled from source (needs the rust-src component).
+# The rest of the settings are in build.cmd.
+[unstable]
+build-std = ["core", "compiler_builtins"]
+build-std-features = ["compiler-builtins-mem"]

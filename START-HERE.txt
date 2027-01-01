@@ -1,0 +1,52 @@
+TinyMix
+-------
+
+ciao. this little purple blob with the headphones does the volume for every
+app on its own. Game too loud, friends too quiet? He's got you.
+
+
+HOW IT WORKS
+
+  1. Open TinyMix.exe. He moves in next to the clock.
+     Can't see him? Click the little ^ arrow down there. He's shy.
+  2. Click him to open the mixer.
+  3. Drag a slider, or just scroll on it. Click the speaker to mute.
+  4. Click anywhere else and he's gone again.
+
+That's the whole manual ;-;
+
+
+GOOD TO KNOW
+
+  - The slider lights up when that app is making noise. So yes, you can
+    finally find out who is making that sound >:(
+  - Right-click him for "Start with Windows" and "Exit".
+  - Mute everything and he takes a nap.
+  - You can poke him. He likes it :>
+
+
+QUESTIONS YOU'LL PROBABLY ASK ME ANYWAY
+
+"My app isn't in the list!"
+  He only shows apps that use sound. Play something first.
+
+"Windows says it doesn't know this app!"
+  True, I'm not a big company :P If I sent him to you, click "More info"
+  and then "Run anyway". If you found him on some random site, don't.
+
+"I moved the folder and now he doesn't start with Windows!"
+  He's looking for his old house. Open him, right-click him, untick
+  "Start with Windows" and tick it again.
+
+"Does he slow down my PC?"
+  Nope. While he's closed he does nothing at all. Same as me on a Sunday xD
+
+"How do I get rid of him?"
+  Right-click him, untick "Start with Windows", click Exit and delete the
+  folder. Wow. After everything he did for you ;(
+
+
+Made for Windows 10 and 11. I only tried 11, so if you're on 10...
+good luck :V
+
+-dani
